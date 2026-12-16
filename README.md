@@ -1,10 +1,10 @@
-# 🚀 Avionics-COTS Communication Stack
+# Avionics-COTS Communication Stack
 
 The Avionics-COTS Communication Stack provides a highly optimized, transport-agnostic, real-time communication solution specifically designed for embedded avionics systems. Extensively tested in a Mars-style rover platform, this stack ensures reliable, deterministic, and zero-copy communication over UART and SPI interfaces.
 
 ---
 
-## 🌟 Key Technical Features
+## Key Technical Features
 
 - **Unified Frame Format:** Common framing for UART and SPI ensures interoperability.
 - **Zero-Copy & Deterministic:** Static memory allocation; strictly no dynamic allocation.
@@ -31,7 +31,7 @@ flowchart LR
 
 ```
 
-## ⚙️ Supported Hardware
+## Supported Hardware
 
 | Component             | Hardware                   | Interface             |
 |-----------------------|----------------------------|-----------------------|
@@ -44,7 +44,7 @@ flowchart LR
 
 ---
 
-## 📡 Communication Protocol
+## Communication Protocol
 
 ### Frame Structure
 ```
@@ -78,7 +78,7 @@ uint8_t frame[] = {
 
 ---
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
 ### Serial Protocol (`SerialProtocol`)
 - **ISR-Driven Parser:** Lightweight finite-state machine implementation.
@@ -116,7 +116,7 @@ void IRAM_ATTR onSPIEvent() {
 
 ---
 
-## 🔀 Packet Routing (`Cosco`)
+## Packet Routing (`Cosco`)
 
 `Cosco` binds the two transports to your application logic and keeps the fast‑path deterministic.
 
@@ -155,7 +155,7 @@ void IRAM_ATTR onSPIEvent() {
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```sh
 git clone https://github.com/<your_repo>/avionics_cots.git
@@ -168,7 +168,7 @@ platformio device monitor -e featheresp32
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```
 avionics_cots/
 ├── src/                # Main application logic
